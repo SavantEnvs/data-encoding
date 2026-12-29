@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: impl-decode
+cmds:
+  - cmd: /mayhem/impl_decode
+    libfuzzer: true
+    timeout: 10

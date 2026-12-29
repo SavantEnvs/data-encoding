@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: impl-encode-len
+cmds:
+  - cmd: /mayhem/impl_encode_len
+    libfuzzer: true
+    timeout: 10

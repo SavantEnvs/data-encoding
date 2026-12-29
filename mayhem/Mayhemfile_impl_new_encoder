@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: impl-new-encoder
+cmds:
+  - cmd: /mayhem/impl_new_encoder
+    libfuzzer: true
+    timeout: 10

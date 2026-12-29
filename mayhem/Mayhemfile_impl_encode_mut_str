@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: impl-encode-mut-str
+cmds:
+  - cmd: /mayhem/impl_encode_mut_str
+    libfuzzer: true
+    timeout: 10

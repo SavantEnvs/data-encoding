@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: round-trip
+cmds:
+  - cmd: /mayhem/round_trip
+    libfuzzer: true
+    timeout: 10

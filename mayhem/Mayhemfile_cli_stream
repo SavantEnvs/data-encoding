@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: cli-stream
+cmds:
+  - cmd: /mayhem/cli_stream
+    libfuzzer: true
+    timeout: 10

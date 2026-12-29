@@ -1,0 +1,31 @@
+[package]
+name = "data-encoding-mayhem-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+data-encoding = { path = "../../lib" }
+data-encoding-fuzz = { path = "../../lib/fuzz" }
+getopts = "0.2"
+libfuzzer-sys = "0.4.3"
+
+[[bin]]
+name = "round_trip"
+path = "fuzz_targets/round_trip.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "cli_stream"
+path = "fuzz_targets/cli_stream.rs"
+test = false
+doc = false
+
+[workspace]
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(fuzzing)'] }

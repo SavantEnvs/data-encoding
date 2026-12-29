@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: spec-encode-decode
+cmds:
+  - cmd: /mayhem/spec_encode_decode
+    libfuzzer: true
+    timeout: 10

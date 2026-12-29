@@ -1,0 +1,6 @@
+project: savantenvs/data-encoding
+target: fuzz-any-spec
+cmds:
+  - cmd: /mayhem/fuzz_any_spec
+    libfuzzer: true
+    timeout: 10
